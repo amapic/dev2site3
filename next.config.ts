@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   reactCompiler: true,
   distDir: process.env.NEXT_BUILD_DIR || 'dist',
   devIndicators: false,
+  turbopack: {
+    root: __dirname,
+  },
   typescript: {
     ignoreBuildErrors: true,
   },
